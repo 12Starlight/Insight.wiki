@@ -1,4 +1,4 @@
-## 1. Hosting on Heroku (09/07/2019)
+## 1. Hosting on Heroku (10/07/2019)
 
 
 ## 2. New account creation, login, and guest/demo login (10/09/2019, 2 days)
