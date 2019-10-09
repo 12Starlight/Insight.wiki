@@ -1,15 +1,15 @@
 ## **Frontend Routes**
 
-:large_blue_diamond: Our components are organized as follows:
+:blue_book: Our components are organized as follows:
 
 
 * `Root`
   * <kbd>App</kbd>
     * `NavBar`
     * (main component goes here)
-    * Footer
+    * `Footer`
 
-:star: The following routes, defined in <kbd>App</kbd>, will render components between `NavBar` and `Footer`.
+:orange_book: The following routes, defined in <kbd>App</kbd>, will render components between `NavBar` and `Footer`.
 
 * `/`
  * <kbd>Splash</kbd>
@@ -26,7 +26,7 @@
     * `PostIndexItem`
 * `/Posts/new`
   * <kbd>PostForm</kdb>
-* `/chirps/:chirpId`
-  * <kbd>ChirpShow</kbd>
-* `/chirps/:chirpId/edit`
-  * <kbd>ChirpForm</kbd>
+* `/posts/:postId`
+  * <kbd>PostShow</kbd>
+* `/posts/:postId/edit`
+  * <kbd>PostForm</kbd>
