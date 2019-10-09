@@ -1,6 +1,6 @@
 ## **Frontend Routes**
 
-:blue_book: Our components are organized as follows:
+:orange_book: Our components are organized as follows:
 
 
 * `Root`
@@ -9,7 +9,7 @@
     * (main component goes here)
     * `Footer`
 
-:orange_book: The following routes, defined in <kbd>App</kbd>, will render components between `NavBar` and `Footer`.
+:blue_book: The following routes, defined in <kbd>App</kbd>, will render components between `NavBar` and `Footer`.
 
 * `/`
  * <kbd>Splash</kbd>
