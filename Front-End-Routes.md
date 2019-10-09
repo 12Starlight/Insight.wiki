@@ -12,7 +12,7 @@
 :blue_book: The following routes, defined in <kbd>App</kbd>, will render components between `NavBar` and `Footer`.
 
 * `/`
- * <kbd>Splash</kbd>
+  * <kbd>Splash</kbd>
 * `/login`
   * <kbd>SessionForm</kbd>
 * `/signup`
