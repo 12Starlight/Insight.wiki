@@ -23,7 +23,7 @@
 * The like count is displayed for each post
 
 
-## 5. Messages (10/17/2019, 3 days)
+## 5. Comments (10/17/2019, 3 days)
 
 * Users have a private list of messages
 * Users can receive messages of followers
